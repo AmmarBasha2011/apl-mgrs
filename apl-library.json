@@ -1,0 +1,20 @@
+{
+  "name": "mgrs",
+  "package": "mgrs",
+  "version": "1.0.0",
+  "title": "مكتبة mgrs — مكتبة mgrs للغة APL للغة APL",
+  "description": "مكتبة mgrs للغة APL. كلمات عربية للغة APL تلف حزمة mgrs.",
+  "entry": "mgrs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mgrs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mgrs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mgrs"
+}
