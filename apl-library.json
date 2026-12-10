@@ -3,7 +3,7 @@
  "package": "mgrs",
  "version": "1.0.0",
  "title": "مكتبة mgrs للغة APL",
- "description": "مكتبة mgrs للغة APL. كلمات عربية للغة APL تلف حزمة mgrs.",
+ "description": "تحويل إحداثيات MGRS العسكرية بأسماء عربية: بين الدرجات والدقائق والثوان.",
  "entry": "mgrs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
